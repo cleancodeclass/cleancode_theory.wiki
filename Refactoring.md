@@ -63,6 +63,12 @@
 ![introduce1](https://user-images.githubusercontent.com/8435910/58403078-cdf2b680-809c-11e9-824f-cc520c9563dc.JPG)
 ![introduce2](https://user-images.githubusercontent.com/8435910/58403084-d0551080-809c-11e9-8c52-047fff943a49.JPG)
 ## ![4 divergentchange](https://user-images.githubusercontent.com/8435910/52395675-65ce9380-2af2-11e9-9353-1053c079375d.GIF)
+* 클래스 추출
+  - 클래스의 일부를 떼내어 새로운 클래스로 만든다.
+  - 개발하면서 클래스는 기능 추가로 점차 방대해진다.
+  - 여러 클래스가 처리해야 할 기능이 하나의 클래스에 들어있을 때
+![extractclass1](https://user-images.githubusercontent.com/8435910/58403645-31c9af00-809e-11e9-97d9-366692e0c936.JPG)
+![extractclass2](https://user-images.githubusercontent.com/8435910/58403649-33937280-809e-11e9-8299-4c2913b0152c.JPG)
 ## ![5 shotgunsurgery](https://user-images.githubusercontent.com/8435910/52395679-6830ed80-2af2-11e9-9155-9f67a4789635.GIF)
 ## ![6 featureenvy](https://user-images.githubusercontent.com/8435910/52395686-69fab100-2af2-11e9-8c72-4aaea9cc878d.GIF)
 ## ![7 switchstatement](https://user-images.githubusercontent.com/8435910/52395689-6bc47480-2af2-11e9-9399-9f38cda7e8b4.GIF)
