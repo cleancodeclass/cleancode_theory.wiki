@@ -85,10 +85,13 @@
   - 클래스 추출 (Extract Class)과 반대되는 개념
   - 클래스의 기능 대부분을 이동시켜 남은 기능이 거의 없을 때
   - 해당 클래스를 가장 많이 사용하는 다른 클래스를 하나 골라서 합친다.
-
-
 ## ![6 featureenvy](https://user-images.githubusercontent.com/8435910/52395686-69fab100-2af2-11e9-8c72-4aaea9cc878d.GIF)
-
 ## ![7 switchstatement](https://user-images.githubusercontent.com/8435910/52395689-6bc47480-2af2-11e9-9399-9f38cda7e8b4.GIF)
-
+* Replace Type Code with State / Strategy
+  - 분류 부호를 상태/ 전략 패턴으로 전환
+  - 상태 / 전략 패턴을 이용해서 분류 기호를 없애는 기법
+  - 분류 부호를 하위클래스로 전환 (with Subclasses)과 비슷한 기법
+  - 분류 부호가 객체 수명주기 동안 변할 때나 하위 클래스를 만들 수 없는 경우 사용
+![r1](https://user-images.githubusercontent.com/8435910/58404935-465b7680-80a1-11e9-9940-c422db641221.JPG)
+![r2](https://user-images.githubusercontent.com/8435910/58404939-48bdd080-80a1-11e9-9e0c-74a787e7c850.JPG)
 ## ![8 comment](https://user-images.githubusercontent.com/8435910/52395695-6e26ce80-2af2-11e9-93cc-ecf2e94e1a7f.GIF)
