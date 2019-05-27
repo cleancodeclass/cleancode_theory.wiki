@@ -35,6 +35,12 @@
   - 언어와 개발자, 개발 방법에 따라 다양함
   - 코드 스멜을 확인하기 위한 다양한 도구들이 있음 (PMD, FindBugs 등)
 ![1 duplicatedcode](https://user-images.githubusercontent.com/8435910/52395663-5fd8b280-2af2-11e9-948b-2b43fc322fb4.GIF)
+* 메서드 추출
+  - 코드를 메서드로 빼낸다.
+  - 메서드가 너무 길거나 코드에 주석을 달아야만 의도를 이해할 수 있을 때
+  - 메서드의 이름은 코드의 목적을 나타내는 직관적인 이름의 메서드여야 한다.
+
+
 ![2 longmethod](https://user-images.githubusercontent.com/8435910/52395666-61a27600-2af2-11e9-9a23-e0ffb27a7e57.GIF)
 ![3 longparameterlist](https://user-images.githubusercontent.com/8435910/52395670-6404d000-2af2-11e9-9caf-632794041b72.GIF)
 ![4 divergentchange](https://user-images.githubusercontent.com/8435910/52395675-65ce9380-2af2-11e9-9353-1053c079375d.GIF)
