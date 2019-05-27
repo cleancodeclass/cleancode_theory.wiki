@@ -39,6 +39,7 @@
   - 코드를 메서드로 빼낸다.
   - 메서드가 너무 길거나 코드에 주석을 달아야만 의도를 이해할 수 있을 때
   - 메서드의 이름은 코드의 목적을 나타내는 직관적인 이름의 메서드여야 한다.
+![extractmethod](https://user-images.githubusercontent.com/8435910/58397898-ddb6ce80-808d-11e9-8ed2-cc881c55b58f.JPG)
 
 
 ![2 longmethod](https://user-images.githubusercontent.com/8435910/52395666-61a27600-2af2-11e9-9a23-e0ffb27a7e57.GIF)
