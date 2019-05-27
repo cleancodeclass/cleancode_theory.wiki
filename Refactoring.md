@@ -51,7 +51,6 @@
   - 호출한 메서드의 매개변수가 계산에 사용될 땐 삭제할 수 없다.
 ![replaceparameterwithmethod1](https://user-images.githubusercontent.com/8435910/58398237-5d916880-808f-11e9-9d2e-9c9e51a7a93d.JPG)
 ![replaceparameterwithmethod2](https://user-images.githubusercontent.com/8435910/58398239-5f5b2c00-808f-11e9-9fa9-21839869a491.JPG)
-![4 divergentchange](https://user-images.githubusercontent.com/8435910/52395675-65ce9380-2af2-11e9-9353-1053c079375d.GIF)
 * 객체를 통째로 전달
   - 매개변수를 객체로 전달해 매개변수를 줄인다.
   - 객체에서 가져온 여러 값을 매개변수로 전달할 때 객체를 통째로 전달하도록 수정한다.
@@ -63,12 +62,8 @@
   - 반복되는 관련 기능을 새로운 클래스로 옮겨 코드 중복을 없앨 수 있다.
 ![introduce1](https://user-images.githubusercontent.com/8435910/58403078-cdf2b680-809c-11e9-824f-cc520c9563dc.JPG)
 ![introduce2](https://user-images.githubusercontent.com/8435910/58403084-d0551080-809c-11e9-8c52-047fff943a49.JPG)
-![5 shotgunsurgery](https://user-images.githubusercontent.com/8435910/52395679-6830ed80-2af2-11e9-9155-9f67a4789635.GIF)
-![6 featureenvy](https://user-images.githubusercontent.com/8435910/52395686-69fab100-2af2-11e9-8c72-4aaea9cc878d.GIF)
-![7 switchstatement](https://user-images.githubusercontent.com/8435910/52395689-6bc47480-2af2-11e9-9399-9f38cda7e8b4.GIF)
-![8 comment](https://user-images.githubusercontent.com/8435910/52395695-6e26ce80-2af2-11e9-93cc-ecf2e94e1a7f.GIF)
-
-
-
-
-
+## ![4 divergentchange](https://user-images.githubusercontent.com/8435910/52395675-65ce9380-2af2-11e9-9353-1053c079375d.GIF)
+## ![5 shotgunsurgery](https://user-images.githubusercontent.com/8435910/52395679-6830ed80-2af2-11e9-9155-9f67a4789635.GIF)
+## ![6 featureenvy](https://user-images.githubusercontent.com/8435910/52395686-69fab100-2af2-11e9-8c72-4aaea9cc878d.GIF)
+## ![7 switchstatement](https://user-images.githubusercontent.com/8435910/52395689-6bc47480-2af2-11e9-9399-9f38cda7e8b4.GIF)
+## ![8 comment](https://user-images.githubusercontent.com/8435910/52395695-6e26ce80-2af2-11e9-93cc-ecf2e94e1a7f.GIF)
