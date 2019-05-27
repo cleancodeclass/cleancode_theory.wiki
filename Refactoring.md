@@ -34,7 +34,7 @@
   - 코드 스멜인지 아닌지의 여부를 결정하는 일은 주관적인 것
   - 언어와 개발자, 개발 방법에 따라 다양함
   - 코드 스멜을 확인하기 위한 다양한 도구들이 있음 (PMD, FindBugs 등)
-![1 duplicatedcode](https://user-images.githubusercontent.com/8435910/52395663-5fd8b280-2af2-11e9-948b-2b43fc322fb4.GIF)
+## ![1 duplicatedcode](https://user-images.githubusercontent.com/8435910/52395663-5fd8b280-2af2-11e9-948b-2b43fc322fb4.GIF)
 * 메서드 추출
   - 코드를 메서드로 빼낸다.
   - 메서드가 너무 길거나 코드에 주석을 달아야만 의도를 이해할 수 있을 때
