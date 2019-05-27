@@ -45,6 +45,13 @@
   - if, then, else 부분을 각각 메서드로 빼낸다.
 ![DecomposeConditional](https://user-images.githubusercontent.com/8435910/58398052-7fd6b680-808e-11e9-836d-3e409526596d.JPG)
 ## ![3 longparameterlist](https://user-images.githubusercontent.com/8435910/52395670-6404d000-2af2-11e9-9caf-632794041b72.GIF)
+* 매개변수 세트를 메서드로 전환
+  - 매개변수를 없애고 직접 메서드를 호출하도록 수정한다.
+  - 매개변수를 전달하는 메서드를 전달받는 쪽에서도 호출할 수 있을 때
+  - 호출한 메서드의 매개변수가 계산에 사용될 땐 삭제할 수 없다.
+![replaceparameterwithmethod1](https://user-images.githubusercontent.com/8435910/58398237-5d916880-808f-11e9-9d2e-9c9e51a7a93d.JPG)
+![replaceparameterwithmethod2](https://user-images.githubusercontent.com/8435910/58398239-5f5b2c00-808f-11e9-9fa9-21839869a491.JPG)
+
 ![4 divergentchange](https://user-images.githubusercontent.com/8435910/52395675-65ce9380-2af2-11e9-9353-1053c079375d.GIF)
 ![5 shotgunsurgery](https://user-images.githubusercontent.com/8435910/52395679-6830ed80-2af2-11e9-9155-9f67a4789635.GIF)
 ![6 featureenvy](https://user-images.githubusercontent.com/8435910/52395686-69fab100-2af2-11e9-8c72-4aaea9cc878d.GIF)
