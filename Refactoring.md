@@ -70,6 +70,25 @@
 ![extractclass1](https://user-images.githubusercontent.com/8435910/58403645-31c9af00-809e-11e9-97d9-366692e0c936.JPG)
 ![extractclass2](https://user-images.githubusercontent.com/8435910/58403649-33937280-809e-11e9-8299-4c2913b0152c.JPG)
 ## ![5 shotgunsurgery](https://user-images.githubusercontent.com/8435910/52395679-6830ed80-2af2-11e9-9155-9f67a4789635.GIF)
+* 메서드 이동(Move Method)
+  - 메서드를 다른 클래스로 이동하는 기법
+  - 메서드가 자신의 클래스보다 다른 클래스의 기능을 더 많이 이용할 때
+  - 클래스에 기능이 너무 많거나 클래스가 의존성이 지나칠 때
+![movemethod](https://user-images.githubusercontent.com/8435910/58404505-368f6280-80a0-11e9-9a25-ee9842e101a4.JPG)
+* 필드 이동(Move Field)
+  - 클래스 내의 필드를 다른 클래스로 옮긴다.
+  - 자신이 속한 클래스보다 다른 클래스에서 더 많이 사용될 때
+![movefield1](https://user-images.githubusercontent.com/8435910/58404595-6fc7d280-80a0-11e9-887e-cd4df0d461e7.JPG)
+![movefield2](https://user-images.githubusercontent.com/8435910/58404604-735b5980-80a0-11e9-8e3b-388713a11d5f.JPG)
+* 클래스 내용 직접 삽입(Inline Class)
+  - 클래스의 모든 기능을 다른 클래스로 합쳐 넣는다.
+  - 클래스 추출 (Extract Class)과 반대되는 개념
+  - 클래스의 기능 대부분을 이동시켜 남은 기능이 거의 없을 때
+  - 해당 클래스를 가장 많이 사용하는 다른 클래스를 하나 골라서 합친다.
+
+
 ## ![6 featureenvy](https://user-images.githubusercontent.com/8435910/52395686-69fab100-2af2-11e9-8c72-4aaea9cc878d.GIF)
+
 ## ![7 switchstatement](https://user-images.githubusercontent.com/8435910/52395689-6bc47480-2af2-11e9-9399-9f38cda7e8b4.GIF)
+
 ## ![8 comment](https://user-images.githubusercontent.com/8435910/52395695-6e26ce80-2af2-11e9-93cc-ecf2e94e1a7f.GIF)
