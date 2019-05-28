@@ -51,7 +51,7 @@
 **4. Strict Cyclomatic Complexity**
    * if 조건 안의 and(&&), or(||)를 별개의 조건문으로 취급 
 
-**6. SonarQube Complexity 산정반식**
+**5. SonarQube Complexity 산정반식**
    * For each of the below java statements the number increments by one.
    * if, for, while, case, catch, throw, return, &&, ||, and ?.
 
