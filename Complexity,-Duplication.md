@@ -1,17 +1,12 @@
 ## Complexity (복잡도)
-> _**I like my code to be elegant and efficient.**_ 
-> The logic should be straightforward and make it hard for bugs to hide, 
-> the dependencies minimal to ease maintenance, 
-> error handling complete according to an articulated strategy, 
-> and performance close to optimal so as not to tempt people 
-> to make the code messy with unprincipled optimizations. 
-> _**Clean code does one thing well.**_
+소스코드 내의 분기분, 반복문 등을 계산식을 통해 정량적으로 산출하는 Sotfware 품질 측정 지표.
 
-Bjarne Stroustrup, inventor of C++:
+Cyclomatic Complexity
 
-> _**Clean code is simple and direct.**_ 
-> Clean code reads like well-written prose. 
-> _**Clean code never obscures the designers intent **_
-> but rather is full of crisp abstractions and straightforward lines of control.
+NPath Complexity
 
-Grady Booch, 
+Modified Cyclomatic Complexity
+
+Strict Cyclomatic Complexity
+
+SonarQube Complexity 산정반식
