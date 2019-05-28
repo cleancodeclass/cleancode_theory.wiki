@@ -1,7 +1,7 @@
 ## Complexity (복잡도)
 소스코드 내의 분기분, 반복문 등을 계산식을 통해 정량적으로 산출하는 Sotfware 품질 측정 지표.
 
-1. **Cyclomatic Complexity**
+**1. Cyclomatic Complexity**
    * McCabe는 10 이하로 유지하라고 권고 (1976년) 
    * PMD
      - 1-4 (low)
@@ -12,13 +12,14 @@
      - 임계치 15
      - 10 이상 refactoring 고려 대상
    
-2. NPath Complexity
+**2. NPath Complexity**
 
-3. Modified Cyclomatic Complexity
+**3. Modified Cyclomatic Complexity**
 
-4. Strict Cyclomatic Complexity
+**4. Strict Cyclomatic Complexity**
 
-5. Cognitive Complexity
+**5. Cognitive Complexity**
 
-5. SonarQube Complexity 산정반식
+**6. SonarQube Complexity 산정반식**
+
 
