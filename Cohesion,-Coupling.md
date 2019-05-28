@@ -23,5 +23,5 @@ class GildedRose {
     }
 }
 </code></pre>
-*** RFC 값은 6 - 생성자인 GildedRose(Item[] items) 메소드, UpdateQuality() 메소드 : 총 2개 - 호출하는 메소드는 getInstance(), createGildedRoseItem(item), updateQuality(), updateSellin() : 총 4개
-*** 만약 gildedRoseItem.updateQuality()를 한번 더 호출한다면?
+   - RFC 값은 6 - 생성자인 GildedRose(Item[] items) 메소드, UpdateQuality() 메소드 : 총 2개 - 호출하는 메소드는 getInstance(), createGildedRoseItem(item), updateQuality(), updateSellin() : 총 4개
+   - 만약 gildedRoseItem.updateQuality()를 한번 더 호출한다면?
