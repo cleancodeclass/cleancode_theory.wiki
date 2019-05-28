@@ -31,6 +31,8 @@
 
 ## Clean Code의 주요 원칙
 https://www.planetgeek.ch/wp-content/uploads/2014/11/Clean-Code-V2.4.pdf
+  ![1](https://user-images.githubusercontent.com/42139382/58451792-f12a6e00-814f-11e9-9894-6d1b66e8fc47.png)
+
 
 ## Clean Code 이론 내용
 https://www.investigatii.md/uploads/resurse/Clean_Code.pdf
