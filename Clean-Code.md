@@ -9,7 +9,7 @@
 
 Bjarne Stroustrup, inventor of C++:
 
-![1](https://user-images.githubusercontent.com/42139382/58450773-4dd75a00-814b-11e9-87d0-7ba3b51ec549.png)
+> ![1](https://user-images.githubusercontent.com/42139382/58450773-4dd75a00-814b-11e9-87d0-7ba3b51ec549.png)
 
 > _**Clean code is simple and direct.**_ 
 > Clean code reads like well-written prose. 
