@@ -23,6 +23,8 @@
 >* 의존성이 적어 단순하고, 테스트코드로 검증된 코드
 >* 코드를 해석하는 시간과 수정하는 시간의 비율은 10(read) : 1 (write)
 >* 대부분의 결함은 기존 코드 수정 시에 발생되므로 이해하기 쉬운 코드는 오류의 위험을 최소화함
+>
+> ![1](https://user-images.githubusercontent.com/42139382/58451551-de636980-814e-11e9-8250-d710496e13ed.png)
 
 ## Clean Code의 주요 원칙
 https://www.planetgeek.ch/wp-content/uploads/2014/11/Clean-Code-V2.4.pdf
