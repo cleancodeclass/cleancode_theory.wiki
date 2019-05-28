@@ -5,8 +5,7 @@
    * McCabe는 10 이하로 유지하라고 권고 (1976년)
      - 분기문, 반복문 (if, for, while 등)에 의해 구분되는 실행 경로의 가지 수
      - 계산식 = E - N + 2P
-     ![1](https://user-images.githubusercontent.com/42139382/58444702-60926480-8134-11e9-8b59-f3ad8be850fa.png)
-
+     ![1](https://user-images.githubusercontent.com/42139382/58444777-9fc0b580-8134-11e9-9dad-32ae598d738a.png)
 
      ![2](https://user-images.githubusercontent.com/42139382/58444537-ab5fac80-8133-11e9-9e15-2c00097bc27a.png)
 
