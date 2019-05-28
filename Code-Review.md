@@ -57,6 +57,8 @@
    - 팀의 응집력. 팀 멤버들간 더 가까워질 수 있게 도움
 
 * 코드리뷰에 임하는 자세
+![codereview](https://user-images.githubusercontent.com/8435910/58443534-6173c800-812d-11e9-9b1c-21bef7ca4df9.png)
+
    - 모두에게 해당
    1. 소스코드가 완벽하지 않다는 것을 인정하자.
    2. Code Review를 통해 새로운 아이디어 및 습관을 배울 수 있다고 생각하자.
