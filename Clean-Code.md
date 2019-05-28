@@ -145,94 +145,95 @@ https://www.planetgeek.ch/wp-content/uploads/2016/03/Clean-Architecture-V1.0.pdf
 > ### 3. Comment
 > * 주석으로 나쁜 코드를 보완하지 말고, 코드로 의도를 표현하라.
 > * 나쁜 주석
-  - 특별한 이유 없이 의무감으로 다는 주석
-  - 코드의 내용을 그대로 반복하는 중복적인 주석 (javadoc 포함)
-  - 주석으로 처리된 코드: 대부분이 주석으로 제거된 코드는 다시 사용되지 않는다.
-* 좋은 주석
-  - 법적인 주석 (저작권, 사용권 등)
-  - 구체적인 정보와 의도를 설명하는 주석
-  - 결과를 경고하는 주석 (eg: “여유 시간이 충분하지 않다면 실행하지 마십시오.”)
-  - TODO, 공개 API에 대한 Javadocs 등
-  ![1](https://user-images.githubusercontent.com/42139382/58452459-6008c680-8152-11e9-8bdb-0f85b9d7fe95.png)
+>   - 특별한 이유 없이 의무감으로 다는 주석
+>   - 코드의 내용을 그대로 반복하는 중복적인 주석 (javadoc 포함)
+>   - 주석으로 처리된 코드: 대부분이 주석으로 제거된 코드는 다시 사용되지 않는다.
+> * 좋은 주석
+>   - 법적인 주석 (저작권, 사용권 등)
+>   - 구체적인 정보와 의도를 설명하는 주석
+>   - 결과를 경고하는 주석 (eg: “여유 시간이 충분하지 않다면 실행하지 마십시오.”)
+>   - TODO, 공개 API에 대한 Javadocs 등
+>   ![1](https://user-images.githubusercontent.com/42139382/58452459-6008c680-8152-11e9-8bdb-0f85b9d7fe95.png)
 
-### 4. Style
-* 적절한 행 길이를 유지하라.(빈 행을 추가하도록 한다.)
-<pre><code>
-package fitnesse.wikitext.widgets;
+> ### 4. Style
+> * 적절한 행 길이를 유지하라.(빈 행을 추가하도록 한다.)
+> <pre><code>
+> package fitnesse.wikitext.widgets;
+> 
+> import java.util.regex.*;
+> 
+> public class BoldWidget extends ParentWidget {
+>     public static final String REGEXP = "'''.+?'''";
+>     private static final Pattern pattern = Pattern.compile("'''(.+?)'''", 
+>         Pattern.MULTILINE + Pattern.DOTALL
+>     );
+> 
+>     public BoldWidget(ParentWidget parent, String text) throws Exception { 
+>         super(parent);
+>         Matcher match = pattern.matcher(text);
+>         match.find();
+>         addChildWidgets(match.group(1)); 
+>     }
+> 
+>     public String render() throws Exception { 
+>         StringBuffer html = new StringBuffer("<b>"); 
+>         html.append(childHtml()).append("</b>"); 
+>         return html.toString();
+>     } 
+> }
+> </code></pre>
+> 
+> * 관련항목간의 거리를 최소화한다.
+>   - 변수는 사용하는 위치에 최대한 가까이 선언한다.
+>   - 종속 관계의 함수는 세로로 가까이 배치한다.
+> * 들여 쓰기 잘하기
+>   ![1](https://user-images.githubusercontent.com/42139382/58452244-a6115a80-8151-11e9-9318-bde50123c01d.png)
 
-import java.util.regex.*;
+> ### 5. Data Structures
+> * 자료는 추상화를 통해 내부 구현 정보를 노출하지 말아야 한다.
+> <pre><code>
+> public class Point {
+>     public double x;
+>     public double y;
+> } 
+> </code></pre>
+> <pre><code>
+> public interface Point {
+>     double getX();
+>     double getY();
+>     void setCartesian(double x, double y));
+>     double getR();
+>     double getTheta();
+>     void setPolar(double r, double theta);
+> }
+> </code></pre>
 
-public class BoldWidget extends ParentWidget {
-    public static final String REGEXP = "'''.+?'''";
-    private static final Pattern pattern = Pattern.compile("'''(.+?)'''", 
-        Pattern.MULTILINE + Pattern.DOTALL
-    );
+> ### 6. Class
+> * 높은 응집도를 유지하도록 한다.
+>   - 클래스는 인스턴스 변수가 적어야 하며, 메소드가 변수를 더 많이 사용할 수록 응집도가 높다.
+>   - 응집도를 유지하면, 작은 단일 역할 클래스로 분리가 가능.
+> 
 
-    public BoldWidget(ParentWidget parent, String text) throws Exception { 
-        super(parent);
-        Matcher match = pattern.matcher(text);
-        match.find();
-        addChildWidgets(match.group(1)); 
-    }
+> ### 7. Error Handling
+> * Null을 반환하거나 파라미터로 넘기는 것은 지양하라.(빈 객체 등을 전달)
+> * Unchecked Exception을 사용하라.
+>   - Checked Exception은 불필요한 예외 처리를 갖게 되기 때문에 되도록 지양하라.
+> ![exception](https://user-images.githubusercontent.com/8435910/52393725-be019780-2aea-11e9-88e1-a332b895645e.GIF)
+>   - Error는 시스템에 비정상적인 상황이 생겼을 때 발생한다. 이는 시스템 레벨에서 발생하기 때문에 심각한 수준의 오류이다. 따라서 개발자가 미리 예측하여 처리할 수 없기 때문에, 애플리케이션에서 오류에 대한 처리를 신경 쓰지 않아도 된다.
+>   - 예외(Exception)는 개발자가 구현한 로직에서 발생한다. 즉, 예외는 발생할 상황을 미리 예측하여 처리할 수 있다. 즉, 예외는 개발자가 처리할 수 있기 때문에 예외를 구분하고 그에 따른 처리 방법을 명확히 알고 적용하는 것이 중요하다.
+> ![exception type](https://user-images.githubusercontent.com/8435910/52393729-c22db500-2aea-11e9-9264-92d3b9b64d0b.GIF)
+>   - 예외는 예외상황에서만 써야 한다. 예외를 생성하고 던지고 잡는 것은 비용이 많이 드는 작업이고 JVM의 최적화 대상에서 빠질 수 있다. 프로그램 흐름을 예외로 제어하려 하면 안된다.
+>   - 복구 가능한 조건에 Checked Exception을, 프로그래밍 에러에 RuntimeException을써라. Error의 하위 클래스는 만들지 말고 처리하지 않는 예외는 모두 RuntimeException의 하위클래스이어야 한다.
+>   - Checked Exception은 꼭 필요할 때만 던져라. catch절에서 특별한 할 일이 없이 없는 API를 checked exception으로 처리하는 것은 프로그램만 더 복잡하게 만들 뿐이다.
 
-    public String render() throws Exception { 
-        StringBuffer html = new StringBuffer("<b>"); 
-        html.append(childHtml()).append("</b>"); 
-        return html.toString();
-    } 
-}
-</code></pre>
-
-* 관련항목간의 거리를 최소화한다.
-  - 변수는 사용하는 위치에 최대한 가까이 선언한다.
-  - 종속 관계의 함수는 세로로 가까이 배치한다.
-* 들여 쓰기 잘하기
-  ![1](https://user-images.githubusercontent.com/42139382/58452244-a6115a80-8151-11e9-9318-bde50123c01d.png)
-
-### 5. Data Structures
-* 자료는 추상화를 통해 내부 구현 정보를 노출하지 말아야 한다.
-<pre><code>
-public class Point {
-    public double x;
-    public double y;
-} 
-</code></pre>
-<pre><code>
-public interface Point {
-    double getX();
-    double getY();
-    void setCartesian(double x, double y));
-    double getR();
-    double getTheta();
-    void setPolar(double r, double theta);
-}
-</code></pre>
-
-### 6. Class
-* 높은 응집도를 유지하도록 한다.
-  - 클래스는 인스턴스 변수가 적어야 하며, 메소드가 변수를 더 많이 사용할 수록 응집도가 높다.
-  - 응집도를 유지하면, 작은 단일 역할 클래스로 분리가 가능.
-
-### 7. Error Handling
-* Null을 반환하거나 파라미터로 넘기는 것은 지양하라.(빈 객체 등을 전달)
-* Unchecked Exception을 사용하라.
-  - Checked Exception은 불필요한 예외 처리를 갖게 되기 때문에 되도록 지양하라.
-![exception](https://user-images.githubusercontent.com/8435910/52393725-be019780-2aea-11e9-88e1-a332b895645e.GIF)
-  - Error는 시스템에 비정상적인 상황이 생겼을 때 발생한다. 이는 시스템 레벨에서 발생하기 때문에 심각한 수준의 오류이다. 따라서 개발자가 미리 예측하여 처리할 수 없기 때문에, 애플리케이션에서 오류에 대한 처리를 신경 쓰지 않아도 된다.
-  - 예외(Exception)는 개발자가 구현한 로직에서 발생한다. 즉, 예외는 발생할 상황을 미리 예측하여 처리할 수 있다. 즉, 예외는 개발자가 처리할 수 있기 때문에 예외를 구분하고 그에 따른 처리 방법을 명확히 알고 적용하는 것이 중요하다.
-![exception type](https://user-images.githubusercontent.com/8435910/52393729-c22db500-2aea-11e9-9264-92d3b9b64d0b.GIF)
-  - 예외는 예외상황에서만 써야 한다. 예외를 생성하고 던지고 잡는 것은 비용이 많이 드는 작업이고 JVM의 최적화 대상에서 빠질 수 있다. 프로그램 흐름을 예외로 제어하려 하면 안된다.
-  - 복구 가능한 조건에 Checked Exception을, 프로그래밍 에러에 RuntimeException을써라. Error의 하위 클래스는 만들지 말고 처리하지 않는 예외는 모두 RuntimeException의 하위클래스이어야 한다.
-  - Checked Exception은 꼭 필요할 때만 던져라. catch절에서 특별한 할 일이 없이 없는 API를 checked exception으로 처리하는 것은 프로그램만 더 복잡하게 만들 뿐이다.
-
-### 8. Unit Tests
-* 테스트코드 작성 및 , 지속적인 유지를 통해 코드에 대한 유연성, 유지보수성 및  재사용성을 확보한다.
-* 깨끗한 테스트의 다섯 가지 원칙(F.I.R.S.T)
-  - Fast : 테스트는 빨라야 한다. 그렇지 않으면 자주 돌릴 엄두를 못내고, 결국 불필요한 테스트가 된다. 
-  - Independent : 각 테스트는 서로 의존하면 안된다. 의존적인 경우 실패의 원인 파악이 어렵다.
-  - Repeatable : 테스트는 어떤 환경에서도 반복 실행 가능해야 한다.
-  - Self-Validating : 테스트 boolean 값으로 결과를 내야 한다. 그렇지 않으면, 자동화에 걸림돌이 된다.
-  - Timely : 테스트는 적시에 작성해야 한다. 실제 코드 직전에 작성해야 적절한 코드가 작성된다.
+> ### 8. Unit Tests
+> * 테스트코드 작성 및 , 지속적인 유지를 통해 코드에 대한 유연성, 유지보수성 및  재사용성을 확보한다.
+> * 깨끗한 테스트의 다섯 가지 원칙(F.I.R.S.T)
+>   - Fast : 테스트는 빨라야 한다. 그렇지 않으면 자주 돌릴 엄두를 못내고, 결국 불필요한 테스트가 된다. 
+>   - Independent : 각 테스트는 서로 의존하면 안된다. 의존적인 경우 실패의 원인 파악이 어렵다.
+>   - Repeatable : 테스트는 어떤 환경에서도 반복 실행 가능해야 한다.
+>   - Self-Validating : 테스트 boolean 값으로 결과를 내야 한다. 그렇지 않으면, 자동화에 걸림돌이 된다.
+>   - Timely : 테스트는 적시에 작성해야 한다. 실제 코드 직전에 작성해야 적절한 코드가 작성된다.
 
 
 
