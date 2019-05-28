@@ -7,7 +7,7 @@
      - 계산식 = E - N + 2P
      - 예제 = 9 - 8 + (2*1) = 3
      ![1](https://user-images.githubusercontent.com/42139382/58444777-9fc0b580-8134-11e9-9dad-32ae598d738a.png)
-     ![1](https://user-images.githubusercontent.com/42139382/58444782-a51e0000-8134-11e9-87af-c709eca146fd.png)
+     ![1](https://user-images.githubusercontent.com/42139382/58444944-5b81e500-8135-11e9-8e8e-ed57d257e66f.png)
      ![1](https://user-images.githubusercontent.com/42139382/58444537-ab5fac80-8133-11e9-9e15-2c00097bc27a.png)
 
    * PMD
