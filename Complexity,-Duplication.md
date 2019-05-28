@@ -68,6 +68,6 @@
 **2. PMD's CPD(Copy/Paste Detector)**
    ![1](https://user-images.githubusercontent.com/42139382/58447260-d1d71500-813e-11e9-94a9-751c15dfee5f.png)
 
-**3. Visual Studio Enterprise
+**3. Visual Studio Enterprise**
    * Analyze -> Analyze Solution for Code Clones
    ![1](https://user-images.githubusercontent.com/42139382/58447574-c506f100-813f-11e9-9665-4b2b56262f78.png)
