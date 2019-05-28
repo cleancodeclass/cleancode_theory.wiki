@@ -6,6 +6,7 @@
 > and performance close to optimal so as not to tempt people 
 > to make the code messy with unprincipled optimizations. 
 > _**Clean code does one thing well.**_
+> 
 > Bjarne Stroustrup, inventor of C++:
 > ![1](https://user-images.githubusercontent.com/42139382/58450773-4dd75a00-814b-11e9-87d0-7ba3b51ec549.png)
 
