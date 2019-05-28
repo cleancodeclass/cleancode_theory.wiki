@@ -10,14 +10,11 @@
 > 
 > ![1](https://user-images.githubusercontent.com/42139382/58450773-4dd75a00-814b-11e9-87d0-7ba3b51ec549.png)
 
+### Grady Booch 의 정의 (inventor of UML)
 > _**Clean code is simple and direct.**_ 
 > Clean code reads like well-written prose. 
 > _**Clean code never obscures the designers intent **_
 > but rather is full of crisp abstractions and straightforward lines of control.
-
-Grady Booch, 
-author of Object-Oriented Analysis 
-and Design with Applications
 
 ![1](https://user-images.githubusercontent.com/42139382/58450834-b9b9c280-814b-11e9-829f-5579c112b0d6.png)
 
