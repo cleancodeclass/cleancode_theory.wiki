@@ -153,6 +153,7 @@ public class EmployeeFactoryImpl implements EmployeeFactory {
   - 구체적인 정보와 의도를 설명하는 주석
   - 결과를 경고하는 주석 (eg: “여유 시간이 충분하지 않다면 실행하지 마십시오.”)
   - TODO, 공개 API에 대한 Javadocs 등
+  ![1](https://user-images.githubusercontent.com/42139382/58452459-6008c680-8152-11e9-8bdb-0f85b9d7fe95.png)
 
 4. Style
 * 적절한 행 길이를 유지하라.(빈 행을 추가하도록 한다.)
