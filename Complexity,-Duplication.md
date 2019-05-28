@@ -3,8 +3,12 @@
 
 1. Cyclomatic Complexity
    * McCabe는 10 이하로 유지하라고 권고 (1976년) 
-       
-
+   * PMD
+     ** 1-4 (low)
+     ** 5-7 (moderate)
+     ** 8-10 (high)
+     ** 11+ (very high)로 구분 (임계치: 10)
+   
 2. NPath Complexity
 
 3. Modified Cyclomatic Complexity
