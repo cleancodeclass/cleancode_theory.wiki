@@ -48,21 +48,21 @@ https://www.planetgeek.ch/wp-content/uploads/2016/03/Clean-Architecture-V1.0.pdf
 ## Clean Code의 주요 영역
   ![1](https://user-images.githubusercontent.com/42139382/58451739-b1fc1d00-814f-11e9-9d00-ded188e6467f.png)
 
-1. Naming
-* 의도를 분명히 밝혀 Naming 하라
-  - 변수나 함수의 클래스의 존재의 이유와 사용방법등을 알기 쉽게 작성해야 한다
-  - 코드가 하는 일을 짐작하기 쉽게 작성해야 한다
-<pre><code>
-//나쁜 예
-int d; // 경과 시간
-// d는 아무런 의미가 드러나지도 않으며 경과시간이나 날짜 수라는 느낌도 들지 않는다.
-
-//좋은 예
-int elapsedTimeInDays;
-int daysSinceCreation;
-int fileAgeInDays;
-// 해당 변수가 어떠한 역할을 하는지 알기 쉽다.
-</code></pre>
+> 1. Naming
+> * 의도를 분명히 밝혀 Naming 하라
+> - 변수나 함수의 클래스의 존재의 이유와 사용방법등을 알기 쉽게 작성해야 한다
+> - 코드가 하는 일을 짐작하기 쉽게 작성해야 한다
+> <pre><code>
+> //나쁜 예
+> int d; // 경과 시간
+> // d는 아무런 의미가 드러나지도 않으며 경과시간이나 날짜 수라는 느낌도 들지 않는다.
+> 
+> //좋은 예
+> int elapsedTimeInDays;
+> int daysSinceCreation;
+> int fileAgeInDays;
+> // 해당 변수가 어떠한 역할을 하는지 알기 쉽다.
+> </code></pre>
 * 잘못된 정보를 피해서  Naming 하라.
   - Naming 시에 잘못된 의미를 담은 단어를 사용해서는 안된다.
   - 서로 흡사한 이름이를 사용하지 않도록 주의한다.
