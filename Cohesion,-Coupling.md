@@ -7,10 +7,11 @@
   * LCOM(Lack of cohension of methods)
     - 메소드 전체 조합에서 필드 교집합이 없는 개수 = P
     - 메소드 전체 조합에서 필드 교집합이 있는 개수 = Q
-    - LCOM = |P| - |Q|, (단, |P| > |Q| 일 경우만)
+    - LCOM = |P| - |Q|, (단, |P| > |Q| 일 경우만), 또는 0
 
-    ![1](https://user-images.githubusercontent.com/42139382/58449061-de5e6c00-8144-11e9-9306-74bfc8c147ff.png)
-
+      ![1](https://user-images.githubusercontent.com/42139382/58449061-de5e6c00-8144-11e9-9306-74bfc8c147ff.png)
+      - 계산 : LCOM = (교집합이 없는 개수)2 - (교집합이 있는 개수)1
+               ※ 교집합이 있는 갯수가 더 많을때는 0
 
 ## Coupling (결합도)
 모듈과 모듈간의 상호 의존 정도를 나타내는 척도.
