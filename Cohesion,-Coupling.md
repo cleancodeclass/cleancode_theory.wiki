@@ -9,7 +9,7 @@
     - 메소드 전체 조합에서 필드 교집합이 있는 개수 = Q
     - LCOM = |P| - |Q|, (단, |P| > |Q| 일 경우만)
 
-![1](https://user-images.githubusercontent.com/42139382/58449061-de5e6c00-8144-11e9-9306-74bfc8c147ff.png)
+    ![1](https://user-images.githubusercontent.com/42139382/58449061-de5e6c00-8144-11e9-9306-74bfc8c147ff.png)
 
 
 ## Coupling (결합도)
