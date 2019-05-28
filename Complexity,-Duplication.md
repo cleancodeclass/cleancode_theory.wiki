@@ -28,6 +28,7 @@
      - https://en.wikipedia.org/wiki/Cyclomatic_complexity
      - https://blogs.grammatech.com/your-cyclomatic-complexity-may-be-wrong
 
+
 **2. NPath Complexity**
    * 실행경로의 수를 수치로 표현하는 이론이다
    * 조건의 분기마다 지수적으로 수치가 높아진다
