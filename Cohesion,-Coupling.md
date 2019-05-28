@@ -78,3 +78,6 @@ Metrics by Chidamber & Kemerer
   * Weighted Methods Per Class (WMC)
     - Class를 개발하고 유지하는 데 얼마나 많은 시간과 노력이 필요한지에 대한 예측 요소 - 더 많은 method를 가지고 있을 수록 자식 Class에 미치는 영향은 크다.
     - Class의 Complexity : 메소드 당 1(생성자는 제외), 메소드의 Complexity의 총합(if절 등)
+  * Number of Children (NOC)
+    - 클래스 계층 구조의 클래스에 종속 된 즉각적인 하위 클래스 수 (작은값을 가질수록 재사용성이 떨어짐. 낮은 복잡도.)
+    - 적당선에서..마무리 필요..
