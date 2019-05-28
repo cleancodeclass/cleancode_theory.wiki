@@ -49,9 +49,9 @@
    * switch-case가 if/else 중복보다 이해 쉽다고 판단
 
 **4. Strict Cyclomatic Complexity**
-
-**5. Cognitive Complexity**
+   * if 조건 안의 and(&&), or(||)를 별개의 조건문으로 취급 
 
 **6. SonarQube Complexity 산정반식**
-
+   * For each of the below java statements the number increments by one.
+   * if, for, while, case, catch, throw, return, &&, ||, and ?.
 
