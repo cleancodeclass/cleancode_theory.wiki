@@ -17,10 +17,13 @@
      - 5-7 (moderate)
      - 8-10 (high)
      - 11+ (very high)로 구분 (임계치: 10)
+
    * Microsoft
      - 임계치 15
      - 10 이상 refactoring 고려 대상
   
+   * SDS 사내 표준은 20
+
    * References
      - https://en.wikipedia.org/wiki/Cyclomatic_complexity
      - https://blogs.grammatech.com/your-cyclomatic-complexity-may-be-wrong
