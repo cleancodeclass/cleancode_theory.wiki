@@ -45,6 +45,8 @@
    * 위의 예제를 Cyclomatic Complexity로 계산하면 5
 
 **3. Modified Cyclomatic Complexity**
+   * switch-case 문의 case 수에 상관없이 1로 산정
+   * switch-case가 if/else 중복보다 이해 쉽다고 판단
 
 **4. Strict Cyclomatic Complexity**
 
