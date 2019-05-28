@@ -71,6 +71,7 @@ public class Item {
 
 ## CK Metrics 소개
 Metrics by Chidamber & Kemerer
+
 RFC, CBO, LCOM, WMC, NOC, DIT 지표의 종합
 
   * Response For a Class (RFC)
