@@ -26,6 +26,9 @@
 >
 > ![1](https://user-images.githubusercontent.com/42139382/58451551-de636980-814e-11e9-8250-d710496e13ed.png)
 
+## CleanCode를 작성해야 하는 이유
+   ![1](https://user-images.githubusercontent.com/42139382/58451619-27b3b900-814f-11e9-918b-7c1afd723b17.png)
+
 ## Clean Code의 주요 원칙
 https://www.planetgeek.ch/wp-content/uploads/2014/11/Clean-Code-V2.4.pdf
 
