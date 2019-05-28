@@ -15,8 +15,8 @@
 > Clean code reads like well-written prose. 
 > _**Clean code never obscures the designers intent **_
 > but rather is full of crisp abstractions and straightforward lines of control.
-
-![1](https://user-images.githubusercontent.com/42139382/58450834-b9b9c280-814b-11e9-829f-5579c112b0d6.png)
+>
+> ![1](https://user-images.githubusercontent.com/42139382/58450834-b9b9c280-814b-11e9-829f-5579c112b0d6.png)
 
 >_**모든 팀원이 이해(understandability)하기 쉽도록 작성된 코드**_
 >* 의존성이 적어 단순하고, 테스트코드로 검증된 코드
