@@ -3,6 +3,14 @@
 
 모듈의 강도를 측정하는 단위다. 단계가 높을수록 순수하고 강하며 좋은 모듈이다.
 
+**1. Cohesion Metrics**
+  * LCOM(Lack of cohension of methods)
+    - 메소드 전체 조합에서 필드 교집합이 없는 개수 = P
+    - 메소드 전체 조합에서 필드 교집합이 있는 개수 = Q
+    - LCOM = |P| - |Q|, (단, |P| > |Q| 일 경우만)
+![1](https://user-images.githubusercontent.com/42139382/58449061-de5e6c00-8144-11e9-9306-74bfc8c147ff.png)
+
+
 ## Coupling (결합도)
 모듈과 모듈간의 상호 의존 정도를 나타내는 척도.
 
@@ -50,5 +58,3 @@ public class Item {
     }
 }
 </code></pre>
-
-**2. Cohesion Metrics **
