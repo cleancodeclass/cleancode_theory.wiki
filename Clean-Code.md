@@ -1,4 +1,5 @@
 ## CleanCode 란 무엇인가?
+> * Bjarne Stroustrup, inventor of C++:
 > _**I like my code to be elegant and efficient.**_ 
 > The logic should be straightforward and make it hard for bugs to hide, 
 > the dependencies minimal to ease maintenance, 
@@ -7,7 +8,6 @@
 > to make the code messy with unprincipled optimizations. 
 > _**Clean code does one thing well.**_
 > 
-> Bjarne Stroustrup, inventor of C++:
 > ![1](https://user-images.githubusercontent.com/42139382/58450773-4dd75a00-814b-11e9-87d0-7ba3b51ec549.png)
 
 > _**Clean code is simple and direct.**_ 
