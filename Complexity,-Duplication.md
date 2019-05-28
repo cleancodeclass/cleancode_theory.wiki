@@ -21,9 +21,9 @@
      - 임계치 15
      - 10 이상 refactoring 고려 대상
   
-   * Reference 
+   * References
      - https://en.wikipedia.org/wiki/Cyclomatic_complexity
-
+     - https://blogs.grammatech.com/your-cyclomatic-complexity-may-be-wrong
 
 **2. NPath Complexity**
 
