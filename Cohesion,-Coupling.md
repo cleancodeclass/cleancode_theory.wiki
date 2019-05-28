@@ -68,3 +68,11 @@ public class Item {
     }
 }
 </code></pre>
+
+## CK Metrics 소개
+Metrics by Chidamber & Kemerer
+
+Response For a Class (RFC)
+Coupling between objects (CBO)
+Lack of Cohesion in Methods (LCOM)
+
