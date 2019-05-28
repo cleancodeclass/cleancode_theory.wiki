@@ -1,5 +1,5 @@
 ## CleanCode 란 무엇인가?
-### Bjarne Stroustrup, inventor of C++:
+### Bjarne Stroustrup 의 정의 (inventor of C++)
 > _**I like my code to be elegant and efficient.**_ 
 > The logic should be straightforward and make it hard for bugs to hide, 
 > the dependencies minimal to ease maintenance, 
