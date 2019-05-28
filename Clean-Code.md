@@ -37,57 +37,6 @@ https://www.investigatii.md/uploads/resurse/Clean_Code.pdf
 ## Clean Architecture
 https://www.planetgeek.ch/wp-content/uploads/2016/03/Clean-Architecture-V1.0.pdf
 
-## 쉬어가는 퀴즈 타임!
-### java.util.Arrays.binarySearch() 메소드입니다. 이 코드는 언제나 잘 동작할까요?
-<pre><code>
-public static int binarySearch(int[] a, int key) {
-    int low = 0;
-    int high = a.length - 1;
-    while (low <= high) {
-        int mid = (low + high) / 2;
-        int midVal = a[mid];
-
-        if (midVal < key)
-            low = mid + 1;
-        else if (midVal > key)
-            high = mid - 1;
-        else
-            return mid; // key found
-    }
-    return -(low + 1); // key not found.
-}
-</code></pre>
-
-### 개선된 코드입니다.
-<pre><code>
-    public static int binarySearch(int[] a, int key) {
-        return binarySearch0(a, 0, a.length, key);
-    }
-    private static int binarySearch0(int[] a, int fromIndex, int toIndex,
-                                     int key) {
-        int low = fromIndex;
-        int high = toIndex - 1;
-
-        while (low <= high) {
-            int mid = (low + high) >>> 1;( 또는 int mid = low + ((high - low) / 2);)
-            int midVal = a[mid];
-
-            if (midVal < key)
-                low = mid + 1;
-            else if (midVal > key)
-                high = mid - 1;
-            else
-                return mid; // key found
-        }
-        return -(low + 1);  // key not found.
-    }
-</code></pre>
-
-Binary Search 알고리즘은 1946년 만들어졌는데(published), 해당 버그는 20년이 지난 1962년에 발견됨.
-심지어, JDK bug 수정도 2006년에서야 적용되었고, 아직도 많은 언어들이 해당 버그를 갖고 있음
-
-https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A7%84_%EA%B2%80%EC%83%89_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98
-
 ## Clean Code의 주요 영역
 1. Naming
 * 의도를 분명히 밝혀 Naming 하라
