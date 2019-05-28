@@ -2,7 +2,9 @@
 소스코드 내의 분기분, 반복문 등을 계산식을 통해 정량적으로 산출하는 Sotfware 품질 측정 지표.
 
 **1. Cyclomatic Complexity**
-   * McCabe는 10 이하로 유지하라고 권고 (1976년) 
+   * McCabe는 10 이하로 유지하라고 권고 (1976년)
+     - 분기문, 반복문 (if, for, while 등)에 의해 구분되는 실행 경로의 가지 수
+
    * PMD
      - 1-4 (low)
      - 5-7 (moderate)
