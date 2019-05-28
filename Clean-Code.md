@@ -33,6 +33,7 @@
 https://www.planetgeek.ch/wp-content/uploads/2014/11/Clean-Code-V2.4.pdf
   ![1](https://user-images.githubusercontent.com/42139382/58451792-f12a6e00-814f-11e9-9894-6d1b66e8fc47.png)
   ![1](https://user-images.githubusercontent.com/42139382/58451880-40709e80-8150-11e9-9045-3592c58d0c0f.png)
+  ![1](https://user-images.githubusercontent.com/42139382/58451993-aa894380-8150-11e9-962d-62d3837f01ae.png)
 
 ## Clean Code 이론 내용
 https://www.investigatii.md/uploads/resurse/Clean_Code.pdf
