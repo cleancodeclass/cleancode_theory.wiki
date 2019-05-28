@@ -77,6 +77,9 @@ int fileAgeInDays;
 //계정 그룹을 표현한다면 
  accountGroup, bunchOfAccouns, 혹은 단순히 accounts 라고 명명한다.
 </code></pre>
+
+   ![1](https://user-images.githubusercontent.com/42139382/58452106-1a97c980-8151-11e9-92fc-c987d525089d.png)
+
 2. Method
 * 함수는 한가지 역할만을 수행해야 한다.
   - 함수는 한 가지를 해야 한다. 그 한 가지를 잘 해야 한다. 그 한 가지만을 해야 한다.
