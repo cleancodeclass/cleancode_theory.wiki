@@ -6,8 +6,11 @@
 ## Coupling (결합도)
 모듈과 모듈간의 상호 의존 정도를 나타내는 척도.
 
+
+**1. Cyclomatic Complexity**
+
 **1. Coupling Metrics**
-  - Response For Class (RFC): 메소드 수 + 호출하는 메소드 종류의 수(중복제거)
+  * Response For Class (RFC): 메소드 수 + 호출하는 메소드 종류의 수(중복제거)
 <pre><code>
 class GildedRose {
     Item[] items;
