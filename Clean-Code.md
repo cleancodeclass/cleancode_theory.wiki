@@ -20,6 +20,8 @@ Grady Booch,
 author of Object-Oriented Analysis 
 and Design with Applications
 
+![1](https://user-images.githubusercontent.com/42139382/58450834-b9b9c280-814b-11e9-829f-5579c112b0d6.png)
+
 >_**모든 팀원이 이해(understandability)하기 쉽도록 작성된 코드**_
 >* 의존성이 적어 단순하고, 테스트코드로 검증된 코드
 >* 코드를 해석하는 시간과 수정하는 시간의 비율은 10(read) : 1 (write)
