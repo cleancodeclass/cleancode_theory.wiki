@@ -95,6 +95,7 @@
 ![r1](https://user-images.githubusercontent.com/8435910/58404935-465b7680-80a1-11e9-9940-c422db641221.JPG)
 ![r2](https://user-images.githubusercontent.com/8435910/58404939-48bdd080-80a1-11e9-9e0c-74a787e7c850.JPG)
 ## ![8 comment](https://user-images.githubusercontent.com/8435910/52395695-6e26ce80-2af2-11e9-93cc-ecf2e94e1a7f.GIF)
+## 간단한 Cleancode Refactoring 사례?
 ![cleancode1](https://user-images.githubusercontent.com/8435910/58442936-b4e41700-8129-11e9-8517-02312ab76167.JPG)
 ![cleancode2](https://user-images.githubusercontent.com/8435910/58442939-b6adda80-8129-11e9-8886-d0e7c0a4b1fe.JPG)
 ![cleancode3](https://user-images.githubusercontent.com/8435910/58442940-b9a8cb00-8129-11e9-97fc-f561515afbdf.JPG)
