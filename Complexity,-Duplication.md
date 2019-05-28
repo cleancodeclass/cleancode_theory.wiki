@@ -42,6 +42,7 @@
      - 단순한 로직임에도 수치가 높아서 Refactoring 요청이 있을 수도 있음
    * 예제 = 2 * 2 * 3 = 12
      ![1](https://user-images.githubusercontent.com/42139382/58445704-92a5c580-8138-11e9-8f04-32724b4b7e0d.png)
+   * 위의 예제를 Cyclomatic Complexity로 계산하면 5
 
 **3. Modified Cyclomatic Complexity**
 
