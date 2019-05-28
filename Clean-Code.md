@@ -186,7 +186,7 @@ public class BoldWidget extends ParentWidget {
   - 변수는 사용하는 위치에 최대한 가까이 선언한다.
   - 종속 관계의 함수는 세로로 가까이 배치한다.
 * 들여 쓰기 잘하기
-   ![1](https://user-images.githubusercontent.com/42139382/58452244-a6115a80-8151-11e9-9318-bde50123c01d.png)
+  ![1](https://user-images.githubusercontent.com/42139382/58452244-a6115a80-8151-11e9-9318-bde50123c01d.png)
 
 5. Data Structures
 * 자료는 추상화를 통해 내부 구현 정보를 노출하지 말아야 한다.
