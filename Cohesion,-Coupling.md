@@ -29,4 +29,26 @@ class GildedRose {
 }
 </code></pre>
 
+  * **C**oupling **B**etween **O**bjects (CBO): 클래스 참조 횟수+참조된 횟수 (생성자로 호출된 경우 & 단순히 Reference type으로 전달하는 경우는 제외)
+    - CBO 값은 5 - Item을 생성 또는 호출하는 클래스는 모두 7개 : AgedBrieItem, BackstagePassItem, GildedRose, GildedRoseItem, NormalItem, SulfurasItem, GildedRoseItemFactory - 하지만, 생성자에서만 사용하는 경우인 SulfurasItem(:updateQuality() 메소드는 빈칸임), Reference Type으로 사용하는 GildedRose 의 경우는 제외됨.
+<pre><code>
+public class Item {
+
+    public String name;
+    public int sellIn;
+    public int quality;
+
+    public Item(String name, int sellIn, int quality) {
+        this.name = name;
+        this.sellIn = sellIn;
+        this.quality = quality;
+    }
+
+   @Override
+   public String toString() {
+        return this.name + ", " + this.sellIn + ", " + this.quality;
+    }
+}
+</code></pre>
+
 **2. Cohesion Metrics **
