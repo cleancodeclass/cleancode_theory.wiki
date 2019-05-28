@@ -61,6 +61,13 @@
 많이 활용되는 중복코드가 변경이되거나 버그가 있는 경우에는 여러 곳에서 수정되어야 한다.
 
 **1. SonarQube를 활용한 점검**
+   * 100개 이상의 연속된 문자와 10줄 이상의 같은 코드가 검출될 경우
+   * sonar.cpd.${language}.minimumTokens 및 sonar.cpd.${language}.minimumLines 속성으로 변경 가능
+   ![1](https://user-images.githubusercontent.com/42139382/58447260-d1d71500-813e-11e9-94a9-751c15dfee5f.png)
+   
+**2. PMD's CPD(Copy/Paste Detector)**
    ![1](https://user-images.githubusercontent.com/42139382/58447260-d1d71500-813e-11e9-94a9-751c15dfee5f.png)
 
-
+**3. Visual Studio Enterprise
+   * Analyze -> Analyze Solution for Code Clones
+   ![1](https://user-images.githubusercontent.com/42139382/58447574-c506f100-813f-11e9-9665-4b2b56262f78.png)
