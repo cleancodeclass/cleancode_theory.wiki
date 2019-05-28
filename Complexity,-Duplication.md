@@ -8,6 +8,9 @@
      - 5-7 (moderate)
      - 8-10 (high)
      - 11+ (very high)로 구분 (임계치: 10)
+   * Microsoft
+     - 임계치 15
+     - 10 이상 refactoring 고려 대상
    
 2. NPath Complexity
 
