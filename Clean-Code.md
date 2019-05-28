@@ -43,6 +43,8 @@ https://www.investigatii.md/uploads/resurse/Clean_Code.pdf
 https://www.planetgeek.ch/wp-content/uploads/2016/03/Clean-Architecture-V1.0.pdf
 
 ## Clean Code의 주요 영역
+  ![1](https://user-images.githubusercontent.com/42139382/58451739-b1fc1d00-814f-11e9-9d00-ded188e6467f.png)
+
 1. Naming
 * 의도를 분명히 밝혀 Naming 하라
   - 변수나 함수의 클래스의 존재의 이유와 사용방법등을 알기 쉽게 작성해야 한다
