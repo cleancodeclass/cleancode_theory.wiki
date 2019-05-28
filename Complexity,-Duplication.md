@@ -2,6 +2,8 @@
 소스코드 내의 분기분, 반복문 등을 계산식을 통해 정량적으로 산출하는 Sotfware 품질 측정 지표.
 
 1. Cyclomatic Complexity
+   * McCabe는 10 이하로 유지하라고 권고 (1976년) 
+       
 
 2. NPath Complexity
 
