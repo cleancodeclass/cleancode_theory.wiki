@@ -85,3 +85,6 @@ Metrics by Chidamber & Kemerer
     - 노드에서 트리의 루트까지의 최대 길이
       (개발자의 이해도가 높은 소스의 경우 대개 작은 값을 가지지만, 이는 재사용성이 떨어지는 소스일 가능성이 높음)
     - 적당선에서..마무리 필요..
+  * CK Matrix
+     ![1](https://user-images.githubusercontent.com/42139382/58449563-d69fc700-8146-11e9-8428-62254f4bb5f0.png)
+   
