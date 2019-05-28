@@ -72,7 +72,7 @@
    * Analyze -> Analyze Solution for Code Clones
    ![1](https://user-images.githubusercontent.com/42139382/58447574-c506f100-813f-11e9-9665-4b2b56262f78.png)
 
-**개선방안**
+**4. 개선방안**
    * 항상 파일을 수정하기 전에 중복 여부 확인
    * 상속을 통한 중복 제거 또는 적절한 디자인 패턴 적용
    * 공통 모듈로 중복 부분 모듈화
