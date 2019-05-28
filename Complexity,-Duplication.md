@@ -20,7 +20,11 @@
    * Microsoft
      - 임계치 15
      - 10 이상 refactoring 고려 대상
-   
+  
+   * Reference 
+     https://en.wikipedia.org/wiki/Cyclomatic_complexity
+
+
 **2. NPath Complexity**
 
 **3. Modified Cyclomatic Complexity**
