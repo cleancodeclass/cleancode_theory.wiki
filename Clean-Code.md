@@ -36,14 +36,11 @@ https://www.planetgeek.ch/wp-content/uploads/2014/11/Clean-Code-V2.4.pdf
   ![1](https://user-images.githubusercontent.com/42139382/58451993-aa894380-8150-11e9-962d-62d3837f01ae.png)
 
 ## Clean Code 이론 내용
-https://www.investigatii.md/uploads/resurse/Clean_Code.pdf
+Robert C Martion - Clean Code
 
 ## Clean Code 참고 동영상
 * Write BETTER Code! 7 Tips to Improve Your Programming Skills : https://youtu.be/vfqvzgkYYF0?list=PLWEGSwIIXaWDPEjAjBaaCph9tJRddgUpW
 * Coding is not difficult | Mark Zukerberg : https://youtu.be/F9GujgK0y2M?list=PLWEGSwIIXaWDPEjAjBaaCph9tJRddgUpW
-
-## Clean Architecture
-https://www.planetgeek.ch/wp-content/uploads/2016/03/Clean-Architecture-V1.0.pdf
 
 ## Clean Code의 주요 영역
   ![1](https://user-images.githubusercontent.com/42139382/58451739-b1fc1d00-814f-11e9-9d00-ded188e6467f.png)
